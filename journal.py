@@ -15,3 +15,9 @@ print("Scores:", scores)
 print("Sum of Scores:", total)
 print("Average of Scores:", average)
 
+# Calculate min and max
+minimum = min(scores)
+maximum = max(scores)
+
+print("Maximum Score:", maximum)
+print("Minimum Score:",minimum)
